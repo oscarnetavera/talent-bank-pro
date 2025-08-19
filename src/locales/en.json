@@ -1,0 +1,51 @@
+{
+  "appName": "Talent Bank",
+  "login": {
+    "title": "Sign in",
+    "email": "Email",
+    "password": "Password",
+    "remember": "Remember me",
+    "demo": "Use demo",
+    "fillDemo": "Fill demo",
+    "submit": "Enter",
+    "hint": "You can use any user or enable demo mode",
+    "error": "Invalid credentials"
+  },
+  "home": {
+    "title": "Talent List",
+    "subtitle": "Showing 2000 records",
+    "search": "Search by name",
+    "gender": "Gender",
+    "nationality": "Nationality",
+    "clearFilters": "Clear filters",
+    "pageSize": "Rows per page",
+    "logout": "Logout",
+    "columns": {
+      "name": "Name",
+      "email": "Email",
+      "gender": "Gender",
+      "country": "Country"
+    }
+  },
+  "header": {
+    "dark": "Dark",
+    "light": "Light",
+    "language": "Language",
+    "logout": "Logout"
+  },
+  "gender": {
+    "male": "Male",
+    "female": "Female"
+  },
+  "countries": {
+    "Spain": "Spain",
+    "Germany": "Germany",
+    "Mexico": "Mexico",
+    "France": "France",
+    "Canada": "Canada",
+    "Brazil": "Brazil",
+    "United States": "United States",
+    "Australia": "Australia",
+    "United Kingdom": "United Kingdom"
+  }
+}

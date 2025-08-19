@@ -1,0 +1,51 @@
+{
+  "appName": "Banco de Talentos",
+  "login": {
+    "title": "Inicia sesión",
+    "email": "Correo",
+    "password": "Contraseña",
+    "remember": "Recordarme",
+    "demo": "Usar demo",
+    "fillDemo": "Rellenar demo",
+    "submit": "Entrar",
+    "hint": "Puedes usar cualquier usuario o activar el modo demo",
+    "error": "Credenciales inválidas"
+  },
+  "home": {
+    "title": "Listado de Talentos",
+    "subtitle": "Mostrando 2000 registros",
+    "search": "Buscar por nombre",
+    "gender": "Género",
+    "nationality": "Nacionalidad",
+    "clearFilters": "Limpiar filtros",
+    "pageSize": "Registros por página",
+    "logout": "Cerrar sesión",
+    "columns": {
+      "name": "Nombre",
+      "email": "Correo",
+      "gender": "Género",
+      "country": "País"
+    }
+  },
+  "header": {
+    "dark": "Oscuro",
+    "light": "Claro",
+    "language": "Idioma",
+    "logout": "Cerrar sesión"
+  },
+  "gender": {
+    "male": "Masculino",
+    "female": "Femenino"
+  },
+  "countries": {
+    "Spain": "España",
+    "Germany": "Alemania",
+    "Mexico": "México",
+    "France": "Francia",
+    "Canada": "Canadá",
+    "Brazil": "Brasil",
+    "United States": "Estados Unidos",
+    "Australia": "Australia",
+    "United Kingdom": "Reino Unido"
+  }
+}
